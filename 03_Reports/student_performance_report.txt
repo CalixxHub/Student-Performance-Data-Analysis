@@ -1,0 +1,71 @@
+
+=================================================
+       STUDENT PERFORMANCE DATA ANALYSIS
+=================================================
+
+PROJECT OVERVIEW
+----------------
+Project Name: Student Performance Data Analysis
+Programming Language: Python
+Libraries: NumPy, Pandas, Matplotlib
+Dataset: 20 Student Records
+
+1. DATASET INFORMATION
+----------------------
+Total Students: 20
+Total Columns: 10
+Total Subjects: 4
+
+2. SUBJECT-WISE AVERAGE MARKS
+-----------------------------
+Maths       76.45
+Science     79.05
+English     80.10
+Computer    83.45
+
+3. OVERALL CLASS PERFORMANCE
+-----------------------------
+Class Average: 79.76
+
+4. GRADE DISTRIBUTION
+---------------------
+Grade
+A+    5
+A     6
+B     5
+C     1
+D     3
+F     0
+
+5. TOP 5 PERFORMING STUDENTS
+----------------------------
+Student_Name  Average_Marks Grade
+      Ananya          94.75    A+
+      Aditya          92.75    A+
+        Isha          92.50    A+
+        Riya          92.50    A+
+       Priya          91.25    A+
+
+6. STUDENTS NEEDING IMPROVEMENT
+-------------------------------
+Student_Name  Average_Marks Grade
+       Rahul          52.50     D
+        Amit          59.50     D
+       Sahil          56.25     D
+
+7. DATA QUALITY
+---------------
+Missing Values: 0
+Duplicate Rows: 0
+
+8. KEY FINDINGS
+---------------
+- Computer has the highest subject average.
+- Maths has the lowest subject average.
+- 3 students scored below 60.
+- Ananya is the top-performing student.
+- The overall class average is 79.76.
+
+=================================================
+                 END OF REPORT
+=================================================
